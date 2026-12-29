@@ -1,0 +1,15 @@
+SAMSUNG ID - PUBLICACION COMO ENLACE NO LISTADO
+
+Este paquete es una página estática. No tiene login ni autenticación.
+Incluye noindex/nofollow y robots.txt para pedir a los buscadores que no la indexen.
+Esto NO garantiza privacidad: quien conozca o reciba la URL podrá abrirla.
+
+PUBLICAR SIN TERMUX:
+1. Entrá a https://dash.cloudflare.com/
+2. Abrí Workers & Pages > Create > Pages > Upload assets (o Direct Upload).
+3. Creá el proyecto y subí los archivos de este ZIP (index.html y robots.txt).
+4. Deploy.
+5. Cloudflare te dará una URL. Para hacerla menos adivinable, usá un nombre de proyecto poco obvio.
+6. Compartí esa URL solo con quien quieras.
+
+No publiques el ZIP ni la URL en un perfil público.
